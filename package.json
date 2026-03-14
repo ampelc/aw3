@@ -81,7 +81,7 @@
 		"@fontsource/geist": "^5.2.8",
 		"@fontsource/source-sans-3": "^5.2.9",
 		"@fontsource/source-sans-pro": "^5.2.5",
-		"@lucide/svelte": "^0.552.0",
+		"@lucide/svelte": "^0.577.0",
 		"@node-rs/argon2": "^2.0.2",
 		"@sveltejs/adapter-node": "^5.5.2",
 		"@tensorflow-models/toxicity": "^1.2.2",

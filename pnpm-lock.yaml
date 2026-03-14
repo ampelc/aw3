@@ -33,8 +33,8 @@ importers:
         specifier: ^5.2.5
         version: 5.2.5
       '@lucide/svelte':
-        specifier: ^0.552.0
-        version: 0.552.0(svelte@5.49.2)
+        specifier: ^0.577.0
+        version: 0.577.0(svelte@5.49.2)
       '@node-rs/argon2':
         specifier: ^2.0.2
         version: 2.0.2
@@ -884,8 +884,8 @@ packages:
   '@lix-js/server-protocol-schema@0.1.1':
     resolution: {integrity: sha512-jBeALB6prAbtr5q4vTuxnRZZv1M2rKe8iNqRQhFJ4Tv7150unEa0vKyz0hs8Gl3fUGsWaNJBh3J8++fpbrpRBQ==}
 
-  '@lucide/svelte@0.552.0':
-    resolution: {integrity: sha512-8wQF1YUKgaXiFidPdHM5NKESArKHLrgf8A1EAOjvqRmdVlL2KFsPxTchez/lMUOJKxXeDgrRKfXQuaN1O5KlhQ==}
+  '@lucide/svelte@0.577.0':
+    resolution: {integrity: sha512-0P6mkySd2MapIEgq08tADPmcN4DHndC/02PWwaLkOerXlx5Sv9aT4BxyXLIY+eccr0g/nEyCYiJesqS61YdBZQ==}
     peerDependencies:
       svelte: ^5
 
@@ -4062,7 +4062,7 @@ snapshots:
 
   '@lix-js/server-protocol-schema@0.1.1': {}
 
-  '@lucide/svelte@0.552.0(svelte@5.49.2)':
+  '@lucide/svelte@0.577.0(svelte@5.49.2)':
     dependencies:
       svelte: 5.49.2
 
