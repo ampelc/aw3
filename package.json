@@ -46,7 +46,7 @@
 		"@tailwindcss/vite": "^4.1.18",
 		"@turbowarp/types": "github:TurboWarp/types-tw#tw",
 		"@types/markdown-it": "^14.1.2",
-		"@types/node": "^22.19.9",
+		"@types/node": "^24.0.0",
 		"@types/yauzl": "^2.10.3",
 		"@vitest/browser": "^3.2.4",
 		"drizzle-kit": "^0.31.8",
