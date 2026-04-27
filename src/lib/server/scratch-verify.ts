@@ -39,7 +39,7 @@ async function fetchAndRegexPage(username: string, page: number): Promise<string
 
 	const response = await fetch(url, {
 		headers: {
-			'User-Agent': 'Mozilla/5.0 (compatible; ScratchVerificationBot/1.0)',
+			'User-Agent': 'Mozilla/5.0 (compatible; ScratchAccountLink/1.0)',
 		},
 	})
 
